@@ -1,0 +1,15 @@
+# Never commit your own TV's details or local state.
+tvhost.sh
+tvhost.local.sh
+scripts/tvhost.local.sh
+*.apk
+*.apks
+*.aab
+adbkey
+adbkey.pub
+adbkey/
+backup/
+shots/
+work/
+*.log
+.DS_Store

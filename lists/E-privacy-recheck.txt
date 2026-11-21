@@ -1,0 +1,14 @@
+# Batch E — tracking/ad packages found re-enabled or missing from earlier batches.
+# AFTSS / sheldon, Fire OS 7.0 PS7712. Disable only.
+
+# Alexa voice (Fire OS re-enables at boot)
+com.amazon.vizzini
+com.amazon.vizzini.ftvcds
+
+# Ads
+com.amazon.ads.video
+com.amazon.ftvads.deeplinking
+
+# Device/client metrics
+com.amazon.device.metrics
+com.amazon.client.metrics

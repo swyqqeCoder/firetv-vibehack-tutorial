@@ -1,0 +1,34 @@
+# Batch A — ads, telemetry, promos. AFTSS / sheldon, Fire OS 7.0 PS7712.
+# Disable only; undo with: TV_HOST=<tv> cleanyourtv/tools/restore.sh lists/A-ads-telemetry.txt
+
+# Advertising / sponsored rows / shopping
+com.amazon.kso.blackbird
+com.amazon.sneakpeek
+com.amazon.hybridadidservice
+com.amazon.hedwig
+com.amazon.tv.easyupgrade
+com.amazon.device.sale.service
+com.amazon.shoptv.client
+com.amazon.shoptv.firetv.client
+com.amazon.minitv.android.app
+com.amazon.csm.htmlruntime
+
+# Telemetry / metrics / diagnostics uploads
+com.amazon.client.metrics.api
+com.amazon.tv.fw.metrics
+com.amazon.wirelessmetrics.service
+com.amazon.perfcollection
+com.amazon.dp.logger
+com.amazon.ceviche
+com.amazon.tv.developer.dataservice
+com.amazon.wifilocker
+com.amazon.privacypassservice
+com.amazon.providers.contentsupport
+
+# Notice banners / release notes / unexplained promo services
+com.amazon.systemnotices
+com.amazon.tv.releasenotes
+com.amazon.uxnotification
+com.amazon.naatyam
+com.amazon.neodelegate
+com.amazon.recess

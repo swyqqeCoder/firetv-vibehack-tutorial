@@ -1,0 +1,24 @@
+# Batch D — Appstore/licensing + Alexa voice search. Owner explicitly approved dropping both.
+# Warning: Fire OS re-enables com.amazon.vizzini at boot on some builds.
+# Already-installed apps keep working; Appstore installs/updates and paid licensing checks will not.
+# AFTSS / sheldon, Fire OS 7.0 PS7712.
+
+# Appstore / licensing
+com.amazon.tigris
+com.amazon.venezia
+com.amazon.android.marketplace
+
+# Alexa voice search + its screens/extras
+com.amazon.vizzini
+com.amazon.vizzini.ftvcds
+com.amazon.aria
+com.amazon.cardinal
+com.amazon.alexa.datastore.app
+com.amazon.aca
+com.amazon.audiohome
+com.amazon.spotify.mediabrowserservice
+com.amazon.tv.alexaalerts
+com.amazon.tv.alexanotifications
+com.amazon.alexa.externalmediaplayer.fireos
+com.amazon.alexamediaplayer.runtime.ftv
+com.amazon.aiondec

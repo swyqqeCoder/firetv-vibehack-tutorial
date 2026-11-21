@@ -1,0 +1,18 @@
+# Batch B — preloaded Amazon apps/services not used. Nothing here is a streaming app.
+# AFTSS / sheldon, Fire OS 7.0 PS7712.
+
+com.amazon.tahoe
+com.amazon.bueller.music
+com.amazon.bueller.photos
+com.amazon.cloud9
+com.amazon.tv.website_launcher
+com.amazon.tmm.tutorial
+com.amazon.storm.lightning.tutorial
+com.amazon.whad
+com.amazon.whasettings
+com.amazon.wha.mediabrowserservice
+com.amazon.whisperjoin.middleware.np
+com.amazon.tv.ffsprovisioneeclient
+com.amazon.ods.kindleconnect
+com.amazon.gamehub
+com.amazon.ssm
